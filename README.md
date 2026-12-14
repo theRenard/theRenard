@@ -1,4 +1,4 @@
-<a href="https://therenard.github.io/diary-site/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"><img src="assets/banner-light.svg" alt="Daniele Tabanella (theRenard), frontend developer. I build things, break them, and write it down." width="840"></picture></a>
+<a href="https://therenard.github.io/log/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg"><img src="assets/banner-light.svg" alt="Daniele Tabanella (theRenard), frontend developer. I build things, break them, and write it down." width="840"></picture></a>
 
 I’m an unlicensed LEGO builder.
 
